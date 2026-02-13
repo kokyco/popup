@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Sugerencia de Regalos</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+  }
+
+  /* Fondo oscuro */
+  .overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+  }
+
+  /* Caja popup */
+  .popup {
+    position: relative;
+    background: #fff;
+    padding: 25px 30px;
+    border-radius: 14px;
+    max-width: 450px;
+    width: 90%;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.35);
+  }
+
+  .popup h2 {
+    margin-top: 0;
+    text-align: center;
+    color: #800020; /* Bordó */
+  }
+
+  .popup ul {
+    padding-left: 20px;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  /* Botón cerrar */
+  .close-x {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #800020;
+    cursor: pointer;
+  }
+
+  /* Botón principal */
+  .popup button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background: #800020;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+  }
+
+  .popup button:hover {
+    background: #5f0017;
+  }
+
+  /* Botón externo (para abrir) */
+  .open-btn {
+    margin: 40px;
+    padding: 12px 25px;
+    font-size: 16px;
+    background: #800020;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+</style>
+</head>
+
+<body>
+
+<button class="open-btn" onclick="openPopup()">Ver sugerencia de regalos</button>
+
+<div class="overlay" id="overlay">
+  <div class="popup">
+    <span class="close-x" onclick="closePopup()">✕</span>
+
+    <h2>SUGERENCIA DE REGALOS</h2>
+
+    <ul>
+      <li>Remera talle M (casual)</li>
+      <li>Short de fútbol talle G</li>
+      <li>Zapatilla N° 43 / 44</li>
+      <li>Shampoo y acondicionador Dove</li>
+      <li>Desodorante Dove</li>
+      <li>Camiseta de fútbol talle M</li>
+      <li>Boxers talle M</li>
+    </ul>
+
+    <button onclick="closePopup()">Cerrar</button>
+  </div>
+</div>
+
+<script>
+  function openPopup() {
+    document.getElementById("overlay").style.display = "flex";
+  }
+
+  function closePopup() {
+    document.getElementById("overlay").style.display = "none";
+  }
+</script>
+
+</body>
+</html>
